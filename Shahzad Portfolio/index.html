@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhammad Shahzad – SEO Specialist, Web Designer, Meta Ads Manager & Social Media Manager. Helping brands grow online with data-driven digital strategies." />
+  <meta name="keywords" content="SEO Specialist, Web Designer, Meta Ads Manager, Social Media Manager, Affiliate Marketing, Muhammad Shahzad" />
+  <meta name="author" content="Muhammad Shahzad" />
+  <meta property="og:title" content="Muhammad Shahzad | Digital Growth Expert" />
+  <meta property="og:description" content="SEO Specialist · Web Designer · Meta Ads Manager · Social Media Manager" />
+  <meta property="og:type" content="website" />
+  <title>Muhammad Shahzad | SEO · Web Design · Meta Ads</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">MS<span class="dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"    class="nav-link" data-text="Home">Home</a></li>
+      <li><a href="#services" class="nav-link" data-text="Services">Services</a></li>
+      <li><a href="#skills"   class="nav-link" data-text="Skills">Skills</a></li>
+      <li><a href="#results"  class="nav-link" data-text="Results">Results</a></li>
+      <li><a href="#projects" class="nav-link" data-text="Projects">Projects</a></li>
+      <li><a href="#about"    class="nav-link" data-text="About">About</a></li>
+      <li><a href="#contact"  class="nav-link" data-text="Contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Available for freelance work
+      </div>
+      <h1 class="hero-name reveal">Muhammad<br /><span class="name-accent">Shahzad</span></h1>
+      <div class="hero-roles reveal">
+        <span class="role-prefix">I'm a&nbsp;</span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc reveal">
+        Crafting data-driven digital experiences — from page-one rankings<br class="br-desktop" />
+        to pixel-perfect interfaces and high-ROI ad campaigns.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#contact" class="btn btn-primary">
+          <span>Hire Me</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#projects" class="btn btn-ghost">View Work</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num" data-target="50">0</span><span class="stat-plus">+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span><span class="stat-label">Clients</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-plus">+</span><span class="stat-label">Years Exp</span></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Do</span>
+        <h2 class="section-title">Services</h2>
+        <p class="section-sub">End-to-end digital solutions tailored to scale your brand.</p>
+      </div>
+      <div class="services-grid">
+
+        <article class="service-card reveal" style="--i:0">
+          <div class="card-glow"></div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="url(#g1)" stroke-width="2"/><path d="M16 32l6-14 6 10 4-6" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="g1" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">SEO Optimization</h3>
+          <p class="service-desc">Technical audits, on-page optimization, backlink strategy, and keyword research that push your site to page one.</p>
+          <ul class="service-list">
+            <li>Technical SEO Audit</li>
+            <li>On-Page Optimization</li>
+            <li>Link Building</li>
+            <li>Core Web Vitals</li>
+          </ul>
+          <div class="card-number">01</div>
+        </article>
+
+        <article class="service-card reveal" style="--i:1">
+          <div class="card-glow"></div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="8" width="40" height="30" rx="3" stroke="url(#g2)" stroke-width="2"/><path d="M16 38v4M32 38v4M12 42h24" stroke="url(#g2)" stroke-width="2" stroke-linecap="round"/><path d="M14 20l5 5 5-5 5 5" stroke="url(#g2)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="g2" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">Web Design</h3>
+          <p class="service-desc">Modern, conversion-focused websites and landing pages built for speed, beauty, and seamless user experience.</p>
+          <ul class="service-list">
+            <li>UI/UX Design</li>
+            <li>Landing Pages</li>
+            <li>WordPress / Elementor</li>
+            <li>Mobile-First Build</li>
+          </ul>
+          <div class="card-number">02</div>
+        </article>
+
+        <article class="service-card reveal" style="--i:2">
+          <div class="card-glow"></div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 12h32v8H8z" stroke="url(#g3)" stroke-width="2" stroke-linejoin="round"/><path d="M12 20v16h24V20" stroke="url(#g3)" stroke-width="2" stroke-linejoin="round"/><path d="M20 28h8M24 24v8" stroke="url(#g3)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="g3" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">Meta Ads Management</h3>
+          <p class="service-desc">ROI-focused Facebook & Instagram ad campaigns — from creative strategy to A/B testing and scaling.</p>
+          <ul class="service-list">
+            <li>Campaign Strategy</li>
+            <li>Audience Targeting</li>
+            <li>A/B Testing</li>
+            <li>Retargeting Funnels</li>
+          </ul>
+          <div class="card-number">03</div>
+        </article>
+
+        <article class="service-card reveal" style="--i:3">
+          <div class="card-glow"></div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="4" stroke="url(#g4)" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="url(#g4)" stroke-width="2"/><circle cx="36" cy="12" r="3" stroke="url(#g4)" stroke-width="2"/><circle cx="12" cy="36" r="3" stroke="url(#g4)" stroke-width="2"/><circle cx="36" cy="36" r="3" stroke="url(#g4)" stroke-width="2"/><path d="M15 14l7 8M33 14l-7 8M15 34l7-8M33 34l-7-8" stroke="url(#g4)" stroke-width="1.5"/><defs><linearGradient id="g4" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">Social Media Management</h3>
+          <p class="service-desc">Strategy, content creation, scheduling, and community management to grow your brand across platforms.</p>
+          <ul class="service-list">
+            <li>Content Strategy</li>
+            <li>Graphic Design (Canva)</li>
+            <li>Growth Hacking</li>
+            <li>Analytics & Reporting</li>
+          </ul>
+          <div class="card-number">04</div>
+        </article>
+
+        <article class="service-card reveal" style="--i:4">
+          <div class="card-glow"></div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 36l8-12 8 8 8-16 8 6" stroke="url(#g5)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="22" r="4" stroke="url(#g5)" stroke-width="2"/><path d="M34 14l2 4 4-2" stroke="url(#g5)" stroke-width="1.5" stroke-linecap="round"/><defs><linearGradient id="g5" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">Affiliate Marketing</h3>
+          <p class="service-desc">Build and monetize niche authority sites with SEO-driven content that generates passive income at scale.</p>
+          <ul class="service-list">
+            <li>Niche Research</li>
+            <li>Content Funnels</li>
+            <li>Monetization Strategy</li>
+            <li>Traffic Scaling</li>
+          </ul>
+          <div class="card-number">05</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Toolkit</span>
+        <h2 class="section-title">Skills</h2>
+        <p class="section-sub">A versatile skill set built from hands-on experience.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-bars reveal">
+          <div class="skill-item" data-level="92">
+            <div class="skill-label"><span>SEO &amp; Technical SEO</span><span class="skill-pct">92%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-item" data-level="85">
+            <div class="skill-label"><span>Meta Ads</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item" data-level="88">
+            <div class="skill-label"><span>Social Media Management</span><span class="skill-pct">88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item" data-level="80">
+            <div class="skill-label"><span>Web Design</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item" data-level="78">
+            <div class="skill-label"><span>Content Writing</span><span class="skill-pct">78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-item" data-level="90">
+            <div class="skill-label"><span>Keyword Research</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item" data-level="82">
+            <div class="skill-label"><span>Canva Design</span><span class="skill-pct">82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-item" data-level="75">
+            <div class="skill-label"><span>Affiliate Marketing</span><span class="skill-pct">75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+        </div>
+        <div class="skills-tags reveal">
+          <h3 class="tags-title">Tools &amp; Platforms</h3>
+          <div class="tag-cloud">
+            <span class="tag">Google Search Console</span>
+            <span class="tag">Google Analytics 4</span>
+            <span class="tag">Ahrefs</span>
+            <span class="tag">SEMrush</span>
+            <span class="tag">Screaming Frog</span>
+            <span class="tag">Meta Ads Manager</span>
+            <span class="tag">WordPress</span>
+            <span class="tag">Elementor</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Buffer</span>
+            <span class="tag">Hootsuite</span>
+            <span class="tag">Yoast SEO</span>
+            <span class="tag">Rank Math</span>
+            <span class="tag">ChatGPT</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Notion</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SEO RESULTS ── -->
+  <section class="section results" id="results">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Proof of Work</span>
+        <h2 class="section-title">SEO Results</h2>
+        <p class="section-sub">Real data. Real growth. Screenshots speak louder than words.</p>
+      </div>
+      <div class="results-grid">
+
+        <article class="result-card reveal" style="--i:0">
+          <div class="card-glow"></div>
+          <div class="result-meta">
+            <span class="result-tag">Google Search Console</span>
+          </div>
+          <div class="result-img-wrap">
+            <div class="result-placeholder">
+              <svg viewBox="0 0 64 64" fill="none"><rect x="4" y="12" width="56" height="40" rx="4" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M4 24h56" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="18" r="2" fill="currentColor" opacity=".4"/><circle cx="21" cy="18" r="2" fill="currentColor" opacity=".4"/><path d="M16 36l8-8 6 6 8-10 8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/></svg>
+              <p>Add screenshot here</p>
+            </div>
+          </div>
+          <div class="result-stats">
+            <div class="rs"><span class="rs-num">+340%</span><span class="rs-label">Impressions</span></div>
+            <div class="rs"><span class="rs-num">+185%</span><span class="rs-label">Clicks</span></div>
+            <div class="rs"><span class="rs-num">6mo</span><span class="rs-label">Timeline</span></div>
+          </div>
+          <p class="result-desc">Grew Search Console impressions from 12K to 52K monthly by fixing technical issues and optimizing top landing pages.</p>
+        </article>
+
+        <article class="result-card reveal" style="--i:1">
+          <div class="card-glow"></div>
+          <div class="result-meta">
+            <span class="result-tag">Keyword Rankings</span>
+          </div>
+          <div class="result-img-wrap">
+            <div class="result-placeholder">
+              <svg viewBox="0 0 64 64" fill="none"><rect x="4" y="12" width="56" height="40" rx="4" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M4 24h56" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="18" r="2" fill="currentColor" opacity=".4"/><circle cx="21" cy="18" r="2" fill="currentColor" opacity=".4"/><rect x="12" y="34" width="6" height="10" rx="1" fill="currentColor" opacity=".3"/><rect x="22" y="28" width="6" height="16" rx="1" fill="currentColor" opacity=".4"/><rect x="32" y="30" width="6" height="14" rx="1" fill="currentColor" opacity=".3"/><rect x="42" y="24" width="6" height="20" rx="1" fill="currentColor" opacity=".5"/></svg>
+              <p>Add screenshot here</p>
+            </div>
+          </div>
+          <div class="result-stats">
+            <div class="rs"><span class="rs-num">47</span><span class="rs-label">Top-3 Keywords</span></div>
+            <div class="rs"><span class="rs-num">120+</span><span class="rs-label">Page-1 Rankings</span></div>
+            <div class="rs"><span class="rs-num">8mo</span><span class="rs-label">Timeline</span></div>
+          </div>
+          <p class="result-desc">Moved 47 target keywords into the top 3 positions through strategic content updates and authority link building.</p>
+        </article>
+
+        <article class="result-card reveal" style="--i:2">
+          <div class="card-glow"></div>
+          <div class="result-meta">
+            <span class="result-tag">Organic Traffic</span>
+          </div>
+          <div class="result-img-wrap">
+            <div class="result-placeholder">
+              <svg viewBox="0 0 64 64" fill="none"><rect x="4" y="12" width="56" height="40" rx="4" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M4 24h56" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="18" r="2" fill="currentColor" opacity=".4"/><circle cx="21" cy="18" r="2" fill="currentColor" opacity=".4"/><path d="M10 44l10-12 8 6 10-14 12 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></svg>
+              <p>Add screenshot here</p>
+            </div>
+          </div>
+          <div class="result-stats">
+            <div class="rs"><span class="rs-num">+270%</span><span class="rs-label">Organic Sessions</span></div>
+            <div class="rs"><span class="rs-num">0.8s</span><span class="rs-label">Avg Page Speed</span></div>
+            <div class="rs"><span class="rs-num">12mo</span><span class="rs-label">Timeline</span></div>
+          </div>
+          <p class="result-desc">Scaled an affiliate niche site from 800 to 3K+ monthly organic visitors through pillar-cluster content architecture.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Selected work from my freelance journey.</p>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card reveal featured" style="--i:0">
+          <div class="card-glow"></div>
+          <div class="project-img">
+            <div class="project-placeholder">
+              <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="url(#pg1)" opacity=".15"/><path d="M10 38l12-14 10 8 12-18 14 10" stroke="url(#pg1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="pg1" x1="0" y1="0" x2="80" y2="50" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+            </div>
+            <div class="project-overlay">
+              <span class="project-tag-badge">Affiliate SEO</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Niche Affiliate Website</h3>
+            <p class="project-desc">Built a full affiliate authority site from scratch. Conducted niche research, created 40+ SEO-optimized articles, and scaled to $800/mo passive income within 12 months.</p>
+            <div class="project-tags">
+              <span>SEO</span><span>Content</span><span>WordPress</span><span>Affiliate</span>
+            </div>
+            <div class="project-metrics">
+              <span>3K+ Organic/mo</span>
+              <span>$800 Revenue/mo</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="--i:1">
+          <div class="card-glow"></div>
+          <div class="project-img">
+            <div class="project-placeholder">
+              <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="url(#pg2)" opacity=".15"/><rect x="10" y="10" width="60" height="30" rx="3" stroke="url(#pg2)" stroke-width="1.5"/><path d="M10 20h60" stroke="url(#pg2)" stroke-width="1" opacity=".5"/><rect x="16" y="25" width="20" height="8" rx="2" fill="url(#pg2)" opacity=".3"/><rect x="44" y="25" width="20" height="8" rx="2" fill="url(#pg2)" opacity=".2"/><defs><linearGradient id="pg2" x1="0" y1="0" x2="80" y2="50" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+            </div>
+            <div class="project-overlay">
+              <span class="project-tag-badge">Local SEO</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Local Business SEO</h3>
+            <p class="project-desc">Full local SEO campaign for a dental clinic — optimized GMB profile, built local citations, and targeted "near me" keywords. Result: top 3 map pack in 4 months.</p>
+            <div class="project-tags">
+              <span>Local SEO</span><span>GMB</span><span>Citations</span>
+            </div>
+            <div class="project-metrics">
+              <span>Top 3 Map Pack</span>
+              <span>+220% Calls</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="--i:2">
+          <div class="card-glow"></div>
+          <div class="project-img">
+            <div class="project-placeholder">
+              <svg viewBox="0 0 80 50" fill="none"><rect width="80" height="50" rx="6" fill="url(#pg3)" opacity=".15"/><circle cx="40" cy="25" r="12" stroke="url(#pg3)" stroke-width="1.5"/><path d="M28 25h24M40 13v24" stroke="url(#pg3)" stroke-width="1" opacity=".5"/><circle cx="40" cy="25" r="5" fill="url(#pg3)" opacity=".3"/><defs><linearGradient id="pg3" x1="0" y1="0" x2="80" y2="50" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+            </div>
+            <div class="project-overlay">
+              <span class="project-tag-badge">Blog Growth</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Blog Traffic Growth</h3>
+            <p class="project-desc">Revamped a lifestyle blog's content strategy using topic clusters. Rewrote existing articles, added FAQs, and fixed technical issues — tripled traffic in 6 months.</p>
+            <div class="project-tags">
+              <span>Content SEO</span><span>GA4</span><span>On-Page</span>
+            </div>
+            <div class="project-metrics">
+              <span>+300% Traffic</span>
+              <span>6 Months</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-visual reveal">
+          <div class="about-avatar">
+            <div class="avatar-ring ring1"></div>
+            <div class="avatar-ring ring2"></div>
+            <div class="avatar-ring ring3"></div>
+            <div class="avatar-inner">
+              <span class="avatar-initials">MS</span>
+            </div>
+            <div class="avatar-badge"><span>BS CS</span></div>
+          </div>
+          <div class="about-cards-float">
+            <div class="float-card fc1">
+              <span class="fc-icon">🚀</span>
+              <span>SEO Expert</span>
+            </div>
+            <div class="float-card fc2">
+              <span class="fc-icon">🎨</span>
+              <span>Web Designer</span>
+            </div>
+            <div class="float-card fc3">
+              <span class="fc-icon">📈</span>
+              <span>Growth Hacker</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="about-lead">Hi, I'm <strong>Muhammad Shahzad</strong> — a digital marketing specialist and web designer helping brands unlock their online potential.</p>
+          <p>I'm currently pursuing a <strong>Bachelor of Science in Computer Science</strong>, which gives me the technical edge to go beyond surface-level marketing. I understand how websites work, how algorithms think, and how to translate that knowledge into real results for clients.</p>
+          <p>Over the past few years I've worked with local businesses, e-commerce stores, and content creators — delivering measurable growth through SEO, social media, paid ads, and conversion-focused web design.</p>
+          <div class="about-highlights">
+            <div class="highlight">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 2l2.4 4.8L18 7.6l-4 3.9.9 5.5L10 14.5 5.1 17l.9-5.5L2 7.6l5.6-.8L10 2z" fill="url(#hs)" /><defs><linearGradient id="hs" x1="2" y1="2" x2="18" y2="18"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+              BS Computer Science Student
+            </div>
+            <div class="highlight">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 2l2.4 4.8L18 7.6l-4 3.9.9 5.5L10 14.5 5.1 17l.9-5.5L2 7.6l5.6-.8L10 2z" fill="url(#hs2)"/><defs><linearGradient id="hs2" x1="2" y1="2" x2="18" y2="18"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+              3+ Years Freelance Experience
+            </div>
+            <div class="highlight">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 2l2.4 4.8L18 7.6l-4 3.9.9 5.5L10 14.5 5.1 17l.9-5.5L2 7.6l5.6-.8L10 2z" fill="url(#hs3)"/><defs><linearGradient id="hs3" x1="2" y1="2" x2="18" y2="18"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+              SEO, SMM, Ads, Design & Affiliate
+            </div>
+            <div class="highlight">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 2l2.4 4.8L18 7.6l-4 3.9.9 5.5L10 14.5 5.1 17l.9-5.5L2 7.6l5.6-.8L10 2z" fill="url(#hs4)"/><defs><linearGradient id="hs4" x1="2" y1="2" x2="18" y2="18"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs></svg>
+              Data-driven, Results-focused
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Have a project in mind? Let's talk.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l9 6 9-6M3 8v10a1 1 0 001 1h16a1 1 0 001-1V8M3 8a1 1 0 011-1h16a1 1 0 011 1"/></svg>
+            </div>
+            <div>
+              <span class="ci-label">Email</span>
+              <a href="mailto:muhammadshahzad@email.com" class="ci-value">muhammadshahzad@email.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 2H7a2 2 0 00-2 2v16a2 2 0 002 2h10a2 2 0 002-2V4a2 2 0 00-2-2z"/><circle cx="12" cy="16" r="1" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <span class="ci-label">Response Time</span>
+              <span class="ci-value">Within 24 hours</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <span class="ci-label">Availability</span>
+              <span class="ci-value">Open to new projects</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Fiverr">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 9.5h-1a1 1 0 000 2h1a1 1 0 000-2zm-3.5-6A1.5 1.5 0 1021 5a1.5 1.5 0 00-1.5-1.5zM1 9.5a1 1 0 000 2h7v5a1 1 0 002 0V11h3v5a1 1 0 002 0V11h2a1 1 0 000-2h-2V7.5a1.5 1.5 0 011.5-1.5H18a1 1 0 000-2h-.5A3.5 3.5 0 0014 7.5V9.5H11V8a3 3 0 00-3-3H1a1 1 0 000 2h7a1 1 0 011 1v1.5H1z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">Select a service…</option>
+              <option>SEO Optimization</option>
+              <option>Web Design</option>
+              <option>Meta Ads Management</option>
+              <option>Social Media Management</option>
+              <option>Affiliate Marketing</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Message sent! I'll get back to you shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#home" class="footer-logo">MS<span class="dot">.</span></a>
+        <p class="footer-copy">© 2025 Muhammad Shahzad. All rights reserved.</p>
+        <a href="#home" class="back-top" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
